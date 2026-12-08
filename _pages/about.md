@@ -156,9 +156,9 @@ J. Xu, X. Zhou, **Yanjing Yang**, T. Liu, J. Xu, C. Zhang, L. Yang, L. Dong
 ### [16] Enhancing the Accuracy and Comprehensibility in Architectural Tactics Detection via Small Model-Augmented Prompt Engineering
 
 L. Cao, H. Zhang, S. Li, D. Li, **Yanjing Yang**, C. Zhong, X. Zhou, Y. Xie  
-*arXiv preprint arXiv:2503.03609*, 2025  
-**Status:** Preprint  
-[arXiv](https://arxiv.org/abs/2503.03609)
+*Science of Computer Programming*, 2026  
+**Status:** Published. **Rank:** CCF B  
+[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0167642326001553) / [arXiv](https://arxiv.org/abs/2503.03609)
 
 ## Research Projects
 
